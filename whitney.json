@@ -1,270 +1,181 @@
 {
 	"title": {
 		"media": {
-			"url": "//www.flickr.com/photos/tm_10001/2310475988/",
-			"caption": "Whitney Houston performing on her My Love is Your Love Tour in Hamburg.",
-			"credit": "flickr/<a href='http://www.flickr.com/photos/tm_10001/'>tm_10001</a>"
+			"url": "data:image/webp;base64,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",
+			"caption": "Machine learning Advancement throught the years!",
+			"credit": "techneztop/<a href='https://technewztop.com/what-is-robots-how-do-they-work/'>robots</a>"
 		},
 		"text": {
-			"headline": "Whitney Houston<br/> 1963 - 2012",
-			"text": "<p>Houston's voice caught the imagination of the world propelling her to superstardom at an early age becoming one of the most awarded performers of our time. This is a look into the amazing heights she achieved and her personal struggles with substance abuse and a tumultuous marriage.</p>"
+			"headline":"Emerging Technology's of Machine Learning <br/> 1950s - 2020s",
+			"text": "<p>The Summary of the Timeline and breakthrought of machine learning</p>"
 		}
 	},
 	"events": [
 		{
 			"media": {
-				"url": "https://s.abcnews.com/images/Entertainment/whitney-cissy-dionne-gty-er-180711_hpEmbed_21x16_992.jpg",
-				"caption": "Houston's with her mother and Gospel singer, Cissy Houston and cousin Dionne Warwick.",
-				"credit": "Cissy Houston photo:<a href='http://www.flickr.com/photos/11447043@N00/418180903/'>Tom Marcello</a><br/><a href='http://commons.wikimedia.org/wiki/File%3ADionne_Warwick_television_special_1969.JPG'>Dionne Warwick: CBS Television via Wikimedia Commons</a>"
+				"url": "https://cdn.britannica.com/81/191581-050-8C0A8CD3/Alan-Turing.jpg?w=300",
+				"credit": "Alan Turing's photo:<a href='https://cdn.britannica.com/81/191581-050-8C0A8CD3/Alan-Turing.jpg?w=300'>Alan Turing </a><br/><a href='https://www.britannica.com/biography/Alan-Turing'>:www.britannica.com/biography</a>"
 			},
 			"start_date": {
-				"month": "8",
-				"day": "9",
-				"year": "1963"
+				"year": "1950"
 			},
 			"text": {
-				"headline": "A Musical Heritage",
-				"text": "<p>Born in New Jersey on August 9th, 1963, Houston grew up surrounded by the music business. Her mother is gospel singer Cissy Houston and her cousins are Dee Dee and Dionne Warwick.</p>"
+				"headline": "Alan turing",
+				"text": "<p>Alan mathison Turing born in july 23 1912, london, England was a british mathematician and logician that contribute to the field of computer science's</p>"
 			}
 		},
 		{
 			"media": {
-				"url": "https://youtu.be/fSrO91XO1Ck",
-				"caption": "",
-				"credit": "<a href=\"http://unidiscmusic.com\">Unidisc Music</a>"
+				"url": "https://youtu.be/4VROUIAF2Do?si=_GEWmCVVhGJjxqXu",
+				"caption": "What is turning test? and how it impact the emerging technology",
+				"credit": "<a href=\"https://youtu.be/4VROUIAF2Do?si=_GEWmCVVhGJjxqXu\">youtube/Eye on tech</a>"
 			},
 			"start_date": {
-				"year": "1978"
+				"year": "1950"
 			},
 			"text": {
-				"headline": "First Recording",
-				"text": "At the age of 15 Houston was featured on Michael Zager's song, Life's a Party."
+				"headline": "The beggining",
+				"text": "The turning test is a benchmark for evaluating the machine's ability to be exhibit an human like traits."
 			}
 		},
 		{
 			"media": {
-				"url": "https://youtu.be/_gvJCCZzmro",
-				"caption": "A young poised Whitney Houston in an interview with EbonyJet.",
-				"credit": "EbonyJet"
+				"url": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_xlarge/public/2019-09/0925_rosenblatt_main.jpg?itok=SE0aS7ds",
+				"caption": "Frank Rosenblatt ’50, Ph.D. ’56, works on the “electronic profile analyzing computer” – a precursor to the perceptron.",
+				"credit": "Melanie lefkowitz"
 			},
 			"start_date": {
-				"year": "1978"
+				"year": "1957"
 			},
 			"text": {
-				"headline": "The Early Years",
-				"text": "As a teen Houston's credits include background vocals for Jermaine Jackson, Lou Rawls and the Neville Brothers. She also sang on Chaka Khan's, 'I'm Every Woman,' a song which she later remade for the <i>Bodyguard</i> soundtrack which is the biggest selling soundtrack of all time. It sold over 42 million copies worldwide."
+				"headline": "The Neaural network's",
+				"text": "The innovation of perceptron the first model of neural network's, the machine that learnings and think's like a human brain."
 			}
 		},
 		{
 			"media": {
-				"url": "https://youtu.be/H7_sqdkaAfo",
-				"caption": "I'm Every Women as performed by Whitney Houston.",
-				"credit": "Arista Records"
+				"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/PaulWerbos-IJCNNseattle1991-07-08.jpg/500px-PaulWerbos-IJCNNseattle1991-07-08.jpg",
+				"caption": "Paul Werbos at the International Joint Conference on Neural Networks (IJCNN) in Seattle on 8 July 1991",
+				"credit": "Rolf Kickuth"
 			},
 			"start_date": {
-				"year": "1978"
+				"year": "1974"
 			},
 			"text": {
-				"headline": "Early Album Credits",
-				"text": "As a teen Houston's credits include background vocals for Jermaine Jackson, Lou Rawls and the Neville Brothers. She also sang on Chaka Khan's, 'I'm Every Woman,' a song which she later remade for the <i>Bodyguard</i> soundtrack which is the biggest selling soundtrack of all time. It sold over 42 million copies worldwide."
+				"headline": "Intro to Backpropagation",
+				"text": "An american social scientist best know for describing the process of training artificial intelligent using Backpropagation of error"
 			}
 		},
 		{
 			"media": {
-				"url": "https://youtu.be/A4jGzNm2yPI",
-				"caption": "Whitney Houston and Clive Davis discussing her discovery and her eponymous first album.",
-				"credit": "Sony Music Entertainment"
-			},
-			"start_date": {
-				"year": "1983"
-			},
-			"text": {
-				"headline": "Signed",
-				"text": "Houston is signed to Arista Records after exec Clive Davis sees her performing on stage with her mother in New York."
-			}
-		},
-		{
-			"media": {
-				"url": "https://youtu.be/m3-hY-hlhBg",
-				"caption": "The 'How Will I Know' video showcases the youthful energy that boosted Houston to stardom.",
-				"credit": "Arista Records Inc."
-			},
-			"start_date": {
-				"year": "1985"
-			},
-			"text": {
-				"headline": "Debut",
-				"text": "Whitney Houston's self titled first release sold over 12 million copies in the U.S. and included the hit singles 'How Will I Know,' 'You Give Good Love,' 'Saving All My Love For You' and 'Greatest Love of All.'"
-			}
-		},
-		{
-			"media": {
-				"url": "https://youtu.be/v0XuiMX1XHg",
-				"caption": "Dionne Warwick gleefully announces cousin, Whitney Houston, the winner of the Best Female Pop Vocal Performance for the song Saving All My Love.",
-				"credit": "<a href='http://grammy.org'>The Recording Academy</a>"
-			},
-			"start_date": {
-				"year": "1986"
-			},
-			"text": {
-				"headline": "'The Grammys'",
-				"text": "In 1986 Houston won her first Grammy for the song Saving All My Love. In total she has won six Grammys, the last of which she won in 1999 for It's Not Right But It's Okay."
-			}
-		},
-		{
-			"media": {
-				"url": "https://youtu.be/eH3giaIzONA",
-				"caption": "I Wanna Dance With Somebody",
-				"credit": "Arista Records Inc."
-			},
-			"start_date": {
-				"year": "1987"
-			},
-			"text": {
-				"headline": "'Whitney'",
-				"text": "Multiplatinum second album sells more than 20 million copies worldwide. With 'Whitney', Houston became the first female artist to produce four number 1 singles on one album including \"I Wanna Dance With Somebody,' 'Didn't We Almost Have It All,' 'So Emotional' and 'Where Do Broken Hearts Go.'"
-			}
-		},
-		{
-			"media": {
-				"url": "https://youtu.be/96aAx0kxVSA",
-				"caption": "\"One Moment In Time\" - Theme song to the 1988 Seoul Olympics",
-				"credit": "Arista Records Inc."
-			},
-			"start_date": {
-				"year": "1988"
-			},
-			"text": {
-				"headline": "\"One Moment In Time\"",
-				"text": "The artist's fame continues to skyrocket as she records the theme song for the Seoul Olympics, 'One Moment In Time.'"
-			}
-		},
-		{
-			"media": {
-				"url": "",
-				"caption": "",
-				"credit": ""
-			},
-			"start_date": {
-				"year": "1989"
-			},
-			"text": {
-				"headline": "Bobby Brown",
-				"text": "Houston and Brown first meet at the Soul Train Music Awards. In an interview with Rolling Stone Magazine, Houston admitted that it was not love at first sight. She turned down Brown's first marriage proposal but eventually fell in love with him."
-			}
-		},
-		{
-			"media": {
-				"url": "https://youtu.be/5Fa09teeaqs",
-				"caption": "CNN looks back at Houston's iconic performance of the national anthem at Superbowl XXV.",
-				"credit": "CNN"
-			},
-			"start_date": {
-				"year": "1991"
-			},
-			"text": {
-				"headline": "Super Bowl",
-				"text": "Houston's national anthem performance captures the hearts and minds of Americans ralllying behind soldiers in the Persian Guf War."
-			}
-		},
-		{
-			"media": {
-				"url": "https://youtu.be/h9rCobRl-ng",
-				"caption": "\"Run To You\" from the 1992 \"Bodyguard\" soundtrack..",
-				"credit": "Arista Records"
+				"url": "https://datascience.columbia.edu/wp-content/uploads/2020/08/Vapnik_web.png",
+				"caption": "Head of the computer science research department",
+				"credit": "<a href='http://commons.wikimedia.org/wiki/File%3AFlickr_Whitney_Houston_performing_on_GMA_2009_4.jpg'>Wikipedia</a>"
 			},
 			"start_date": {
 				"year": "1992"
 			},
 			"text": {
-				"headline": "\"The Bodyguard\"",
-				"text": "Houston starred opposite Kevin Costner in the box office hit, The Bodyguard. The soundtrack to the movie sold over 44 million copies worldwide  garnering 3 Grammy's for the artist."
+				"headline": "non-linear SVM",
+				"text": "Vapnik Introduced the kernel trick for maximum clasifiers, this lead to the breakthrought of non-linear Support Vector Machine that is used to classify data"
 			}
 		},
 		{
 			"media": {
-				"url": "https://youtu.be/5cDLZqe735k",
-				"caption": "Bobby Brown performing \"My Prerogrative,\" from his \"Don't be Cruel\" solo album. Bobby Brown first became famous with the R&B group, New Edition.",
-				"credit": ""
+				"url": "https://th.bing.com/th/id/OIP.Qknghf6lIVN8O2Jc65xD9wAAAA?w=115&h=155&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+				"caption": "A Danish computer scientist known for her contributions to machine learning.",
+				"credit": "Google research Inc."
 			},
 			"start_date": {
-				"year": "1992"
+				"year": "1995"
 			},
 			"text": {
-				"headline": "Married Life",
-				"text": "<p>After three years of courtship, Houston marries New Edition singer Bobby Brown. Their only child Bobbi Kristina Brown was born in 1993.</p><p>In 2003 Brown was charged with domestic violence after police responded to a domestic violence call. Houston and Brown were featured in the reality show, \"Being bobby Brown,\" and divorced in 2007.</p>"
+				"headline": "More flexible SVM",
+				"text": "In 1993 a more flexible fomulation is created that capable of handling imperfectly sepperable data this is later published in 1995"
 			}
 		},
 		{
 			"media": {
-				"url": "//upload.wikimedia.org/wikipedia/commons/d/dd/ABC_-_Good_Morning_America_-_Diane_Sawyer.jpg",
-				"caption": "Diane Sawyer ",
-				"credit": "flickr/<a href='http://www.flickr.com/photos/23843757@N00/194521206/'>Amanda Benham</a>"
+				"url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Leo_Breiman.jpg",
+				"caption": "An American statistician at the University of California, Berkeley and a member of the United States National Academy of Sciences.",
+				"credit": "samsi.info"
 			},
 			"start_date": {
-				"year": "2002"
+				"year": "2001"
 			},
 			"text": {
-				"headline": "Crack is Whack",
-				"text": "<p>Houston first publicly admitted to drug use in an interview with Diane Sawyer. The singer coined the term \"Crack is Whack,\" saying that she only used more expensive drugs.</p>"
+				"headline": "Introduction of Random Forest",
+				"text": "<p>Random Forests are an ensemble learning method primarily used for classification and regression tasks. The technique combines multiple decision trees, where each tree is trained on a random subset of the data and features. The final prediction is made by aggregating the outputs of all the trees, typically through majority voting (for classification) or averaging (for regression).</p>"
 			}
 		},
 		{
 			"media": {
-				"url": "https://youtu.be/KLk6mt8FMR0",
-				"caption": "Addiction expert, Dr. Drew, talks about Whitney's death and her struggle with addiction.",
-				"credit": "CNN"
+				"url": "https://e3.365dm.com/21/03/1600x900/skynews-geoffrey-hinton_5309331.jpg?20210318110955",
+				"caption": "Geoffrey E. Hinton, Ruslan R. Salakhutdinov person responsible for reviving deep nueral networks",
+				"credit": "Alexander martin"
 			},
 			"start_date": {
-				"year": "2004"
+				"year": "2006"
 			},
 			"text": {
-				"headline": "Rehab",
-				"text": "<p>Houston entered rehab several times beginning in 2004. She declared herself drug free in an interview with Oprah Winfrey in 2009 but returned to rehab in 2011.</p>"
+				"headline": "Deep belief neural networks",
+				"text": "<p>a type of deep neural network made up of multiple layers of Restricted Boltzmann Machines (RBMs), where each layer learns to represent features of the data at different levels of abstraction.</p>"
 			}
 		},
 		{
 			"media": {
-				"url": "",
-				"caption": "",
-				"credit": ""
+				"url": "https://www.zdnet.com/a/img/resize/cbdfcc9ffe02c07ec17d656be49e670a55e467ec/2025/03/20/1fff3c66-1148-433b-859b-e53ca710522c/u-of-toronto-2013-hinton-krizhevsky-sutskever.jpg?auto=webp&width=1280",
+				"caption": "Alex Krizhevsky, Ilya Sutskever, Geoffrey Hinton the person responsible for revolutionizing deep neural networks",
+				"credit": "Tierman rey"
 			},
 			"start_date": {
-				"year": "2005"
-			},
-			"text": {
-				"headline": "Being Bobby Brown",
-				"text": "<p>Being Bobby Brown was a reality show starring Brown and wife Whitney Houston. Houston refused to sign for a second season. A clip of her telling Brown to \"Kiss my ass,\" became a running gag on The Soup.</p>"
-			}
-		},
-		{
-			"media": {
-				"url": "",
-				"caption": "",
-				"credit": ""
-			},
-			"start_date": {
-				"year": "2010"
-			},
-			"text": {
-				"headline": "A Rocky Comeback",
-				"text": "<p>Houston's comeback tour is cut short due to a diminished voice damaged by years of smoking. She was reportedly devastated at her inability to perform like her old self.</p>"
-			}
-		},
-		{
-			"media": {
-				"url": "//twitter.com/Blavity/status/851872780949889024",
-				"caption": "Houston, performing on Good Morning America in 2009.",
-				"credit": "<a href='http://commons.wikimedia.org/wiki/File%3AFlickr_Whitney_Houston_performing_on_GMA_2009_4.jpg'>Asterio Tecson</a> via Wikimedia"
-			},
-			"start_date": {
-				"month": "2",
-				"day": "11",
 				"year": "2012"
 			},
 			"text": {
-				"headline": "Whitney Houston<br/> 1963-2012",
-				"text": "<p>Houston, 48, was discovered dead at the Beverly Hilton Hotel on  on Feb. 11, 2012. She is survived by her daughter, Bobbi Kristina Brown, and mother, Cissy Houston.</p>"
+				"headline": "Revolutionizing neural networks",
+				"text": "<p>the most important developments is the emergence in 2012 of AlexNet, a neural network that, for the first time, demonstrated a huge jump in a computer's ability to recognize images.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Ian_Goodfellow.jpg/500px-Ian_Goodfellow.jpg",
+				"caption": "A american computer scinetist Ian goodfellow mountain phote",
+				"credit": "Ian goodfellow"
+			},
+			"start_date": {
+				"year": "2014"
+			},
+			"text": {
+				"headline": "Innovation of GAN",
+				"text": "<p>The creation of generative adversarial nueral networks ,new way to generate realistic images and data.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://techynewz.com/wp-content/uploads/2024/12/6.png",
+				"caption": "a pioneering researcher whose work has profoundly impacted the AI community.",
+				"credit": "Admin"
+			},
+			"start_date": {
+				"year": "2017"
+			},
+			"text": {
+				"headline": "Introduction of transformer",
+				"text": "<p>introducing a new way to handle sequential data without relying on recurrence (RNNs) or convolutions (CNNs). this later on greatly impacted the AI community</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "2020"
+			},
+			"text": {
+				"headline": "Present day",
+				"text": "<p>In early 2020 the Transformer are widely use on massive AI system such as (Gemini, Llama, GPT)</p>"
 			}
 		}
 	]
